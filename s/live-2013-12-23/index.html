@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<base href="../../">
+<title>Live 23.12.2013 – Fajfer</title>
+<meta name="description" content="December 2013 · Electronic · 0:38:38 · Live recording, 23 December 2013.">
+<meta property="og:type" content="music.song">
+<meta property="og:title" content="Live 23.12.2013 – Fajfer">
+<meta property="og:description" content="December 2013 · Electronic · 0:38:38 · Live recording, 23 December 2013.">
+<meta property="og:url" content="https://fajfermusic.github.io/s/live-2013-12-23/">
+<meta property="og:image" content="https://fajfermusic.github.io/covers/live-2013-12-23.jpg">
+<meta property="og:audio" content="https://fajfersets.z36.web.core.windows.net/audio/live-2013-12-23.mp3">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0d1230">
+<link rel="icon" href="covers/lama-400.jpg">
+<link rel="apple-touch-icon" href="cover.jpg">
+<link rel="alternate" type="application/rss+xml" title="Fajfer – DJ sets" href="feed.xml">
+<style>
+:root{--bg:#0b0f26;--panel:#141a3a;--panel2:#1b2350;--ink:#f3ecd2;--mute:#a7a8c0;--acc:#ff7a3d;--wave:#3a4378}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--acc)}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+button,a,canvas{-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+.hero{position:relative;height:clamp(200px,32vw,340px);background:url(banner.jpg) center/cover;display:flex;align-items:flex-end}
+.hero{overflow:hidden}
+.rider{position:absolute;right:clamp(0px,10vw,220px);top:3%;height:94%;width:auto;pointer-events:none;transform:rotate(-6deg);filter:drop-shadow(0 6px 14px rgba(1,1,42,.35))}
+@media (max-width:640px){.rider{height:62%;right:-6px;top:4%}}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,15,38,.05),rgba(11,15,38,.85))}
+.hero .in{position:relative;z-index:1;display:flex;gap:20px;align-items:flex-end;padding:0 24px 22px;max-width:1080px;margin:0 auto;width:100%}
+.hero #avatar{width:clamp(88px,14vw,150px);aspect-ratio:1;border-radius:50%;border:3px solid var(--ink);object-fit:cover}
+.hero h1{margin:0;font-size:clamp(34px,6vw,60px);letter-spacing:.04em;line-height:1}
+.hero p{margin:6px 0 0;color:var(--ink);opacity:.85}
+main{max-width:1080px;margin:0 auto;padding:20px 24px 140px}
+.bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:4px 0 18px}
+.pill{border:1px solid var(--wave);border-radius:999px;padding:7px 14px;font-size:14px;line-height:1.2;text-decoration:none;color:var(--ink);display:inline-flex;gap:6px;align-items:center;white-space:nowrap}
+.pill svg{width:15px;height:15px;fill:currentColor;flex:none}
+.pill:hover{border-color:var(--acc)}
+.pill.acc{background:var(--acc);border-color:var(--acc);color:#1a0b00;font-weight:600}
+details.bio{color:var(--mute);margin-bottom:22px;max-width:760px}
+details.bio summary{cursor:pointer;color:var(--ink)}
+.set{display:grid;grid-template-columns:150px 1fr;gap:18px;padding:16px;background:var(--panel);border-radius:10px;margin-bottom:14px;scroll-margin-top:12px}
+.set.hl{outline:2px solid var(--acc)}
+.cov{position:relative;width:150px;aspect-ratio:1;border-radius:6px;overflow:hidden;background:#000}
+.cov img{width:100%;height:100%;object-fit:cover;display:block}
+.head{display:flex;gap:12px;align-items:center}
+.play{flex:none;width:46px;height:46px;border-radius:50%;background:var(--acc);display:grid;place-items:center}
+.play svg{width:20px;height:20px;fill:#1a0b00}
+.ttl{min-width:0}
+.setlink{color:inherit;text-decoration:none}.setlink:hover{text-decoration:underline}
+.bio p{margin:.6em 0}
+.ttl h2{margin:0;font-size:19px;line-height:1.25;overflow-wrap:anywhere}
+.more summary{cursor:pointer;padding:4px 0}
+.meta{color:var(--mute);font-size:13px}
+.tag{display:inline-block;background:var(--panel2);border-radius:4px;padding:1px 7px;margin-left:6px;font-size:12px;color:var(--ink)}
+canvas.wave{width:100%;height:64px;display:block;margin:12px 0 6px;cursor:pointer;touch-action:none}
+.tools{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.tools .pill{font-size:13px;padding:6px 12px}
+.tools .size{color:var(--mute);font-size:12px}
+.resume{border-color:var(--acc);color:var(--acc)}.resume:empty{display:none}
+.more{margin-top:10px;font-size:14px;color:var(--mute);white-space:pre-line}
+.more ol{margin:8px 0 0;padding-left:26px;white-space:normal}
+.more li{padding:1px 0}
+.more li.now{color:var(--acc);font-weight:600}
+.ts{color:var(--acc);font-variant-numeric:tabular-nums;margin-right:6px}
+.player{position:fixed;left:0;right:0;bottom:0;background:rgba(20,26,58,.97);backdrop-filter:blur(8px);border-top:1px solid var(--wave);padding:10px 16px calc(10px + env(safe-area-inset-bottom));display:none;z-index:9}
+.player.on{display:block}
+.pin{max-width:1080px;margin:0 auto;display:grid;grid-template-columns:auto auto 1fr;gap:14px;align-items:center}
+.pin img{width:48px;height:48px;border-radius:4px;object-fit:cover}
+.ctr{display:flex;gap:6px;align-items:center}
+.ctr button{width:38px;height:38px;border-radius:50%;display:grid;place-items:center}
+.ctr button svg{width:20px;height:20px;fill:var(--ink)}
+.ctr .big{background:var(--acc);width:44px;height:44px}.ctr .big svg{fill:#1a0b00}
+.pinfo{min-width:0}
+.pinfo b{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.prog{display:flex;gap:10px;align-items:center;font-size:12px;color:var(--mute);font-variant-numeric:tabular-nums}
+.prog input{flex:1;min-width:0;accent-color:var(--acc);height:24px;margin:0}
+.sub{position:fixed;inset:0;background:rgba(0,0,0,.6);display:none;align-items:center;justify-content:center;z-index:10;padding:20px}
+.sub.on{display:flex}
+.sub .box{background:var(--panel);border-radius:12px;padding:22px;max-width:520px;width:100%}
+.sub code{display:block;background:var(--bg);padding:10px;border-radius:6px;word-break:break-all;margin:10px 0;font-size:13px}
+.sub .row{display:flex;gap:8px;flex-wrap:wrap}
+.toast{position:fixed;left:50%;bottom:150px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:8px 14px;border-radius:8px;font-size:14px;opacity:0;transition:opacity .2s;pointer-events:none;z-index:11}
+.toast.on{opacity:1}
+footer{color:var(--mute);font-size:13px;margin-top:30px}
+@media (max-width:640px){
+ html,body{font-size:16px}
+ .hero{height:200px}
+ .hero .in{gap:14px;padding:0 14px 16px}
+ .hero #avatar{width:76px;border-width:2px}
+ .hero h1{font-size:34px}
+ .hero p{font-size:13px;line-height:1.35;max-width:62vw}
+ main{padding:14px 12px 170px}
+ .bar{gap:8px;margin-bottom:14px}
+ .bar .pill{padding:9px 14px}
+ .bar .pill.acc{flex:1 1 100%;justify-content:center}
+ #stats{flex-basis:100%}
+ details.bio{margin-bottom:14px;font-size:15px}
+ details.bio summary{padding:6px 0}
+ .set{grid-template-columns:64px 1fr;gap:10px 12px;padding:12px;border-radius:12px;margin-bottom:10px}
+ .cov{width:64px;border-radius:6px}
+ .set .body{display:contents}
+ .set .head{grid-column:2;gap:10px}
+ .set .rest{grid-column:1/-1}
+ .ttl h2{font-size:16px}
+ .meta{font-size:12.5px}
+ .tag{margin-left:0;margin-top:3px}
+ .play{width:46px;height:46px}
+ canvas.wave{height:48px;margin:6px 0 8px}
+ .tools{gap:6px}
+ .tools .pill{padding:8px 12px;font-size:13.5px}
+ .more{font-size:14.5px}
+ .more summary{padding:8px 0}
+ .more ol{padding-left:24px}
+ .more li{padding:4px 0}
+ .player{padding:8px 12px calc(10px + env(safe-area-inset-bottom))}
+ .pin{grid-template-columns:1fr auto;grid-template-areas:"prog prog" "title ctr";gap:6px 10px}
+ .pin img{display:none}
+ .pinfo{display:contents}
+ .pinfo b{grid-area:title;align-self:center;font-size:14px}
+ .prog{grid-area:prog}
+ .ctr{grid-area:ctr;gap:2px}
+ .ctr button{width:44px;height:44px}
+ .ctr .big{width:48px;height:48px}
+ .sub{align-items:flex-end;padding:0}
+ .sub .box{border-radius:16px 16px 0 0;padding:20px 16px calc(20px + env(safe-area-inset-bottom))}
+ .sub .row .pill{padding:10px 14px}
+ footer{font-size:12.5px}
+}
+</style>
+</head>
+<body>
+<header class="hero"><img class="rider" src="rider.webp" alt="" aria-hidden="true"><div class="in">
+ <img src="avatar.jpg" alt="Fajfer" id="avatar">
+ <div><h1>FAJFER</h1><p>Warsaw · progressive techno · minimal · deep · DJ sets 2001–2016</p></div>
+</div></header>
+
+<main>
+ <div class="bar">
+  <a class="pill" href="./">← All sets</a><button class="pill acc" id="subBtn">🎧 Subscribe in a podcast app</button>
+  <a class="pill" href="feed.xml">RSS</a>
+  <a class="pill" href="https://soundcloud.com/fajfer" rel="noopener">SoundCloud</a>
+  <span class="meta" id="stats"></span>
+ </div>
+ <details class="bio"><summary>About</summary><p>Fajfer fell in love with mixing vinyl early on, and in 2000 he played his first public set at a Warsaw club. A year later, together with a group of friends, he co-founded the Reformation collective, which built a devoted following across Poland. Back then his sets were fast, energetic and pumping, built mostly on UK tunes.</p><p>Over time his taste moved away from straightforward, driving tracks. His music slowed down and he started looking for energy in other places. After four or five years the Reformation soundsystem disbanded, and its members went their own ways with good memories.</p><p>Over the decade that followed, Fajfer played many events and often supported some of the biggest names in electronic music, including Jeff Mills, Chris Liberator, Mark Sinclair and Oberon. He has also worked on his own productions, but he&#x27;s highly self-critical and sets the bar high, maybe too high. Fortunately, that same standard shows in his DJ sets: rich, harmonic and deeply satisfying.</p></details>
+ <details class="bio"><summary>The sound</summary><p>Fajfer&#x27;s music has travelled a long way in two decades. It began in the early 2000s with the Reformation crew: fast, hard and euphoric, with hard NRG, acid and trance, heard in sets like <em>Jedziemy do Maćka</em> and the back-to-back with Questman at <em>Perfect Wave</em>.</p><p>By the end of the decade the tempo had dropped and the focus moved to depth and atmosphere. His progressive techno and minimal sets from 2009–2012 (<em>audio sushi</em>, <em>PsyRoots</em>, <em>Safari</em>, <em>null and void</em>) draw on Kollektiv Turmstrasse, Guy J, Max Cooper, Monolake, Extrawelt and 16 Bit Lolitas. They are long, patient journeys where hypnotic grooves meet melody, with the odd turn into dubstep and broken bass from Burial or Martyn.</p><p>His later sets (<em>Lama</em>, <em>Better Than Ever</em>, <em>black milk</em>, <em>After</em>) lean towards melodic, deep and emotional techno: Jon Hopkins, Darkside, Maceo Plex, DJ Koze, GusGus, Nicolas Jaar. Some tracks are reworked in his own edits.</p><p>What ties it all together is harmony. Tracks are chosen and mixed in key, so a set flows as one story rather than a playlist. Expect 60 to 120 minutes of carefully built tension, warmth and release.</p></details>
+ <div id="list"></div>
+ <footer>All sets mixed by Fajfer.</footer>
+</main>
+
+<div class="player" id="player"><div class="pin">
+ <img id="pImg" alt="">
+ <div class="ctr">
+  <button id="back" title="Back 15 s" aria-label="Back 15 seconds"><svg viewBox="0 0 24 24"><path d="M12 5V1L7 6l5 5V7a6 6 0 1 1-6 6H4a8 8 0 1 0 8-8z"/></svg></button>
+  <button id="pp" class="big" aria-label="Play/pause"><svg viewBox="0 0 24 24" id="ppIcon"><path d="M8 5v14l11-7z"/></svg></button>
+  <button id="fwd" title="Forward 30 s" aria-label="Forward 30 seconds"><svg viewBox="0 0 24 24"><path d="M12 5V1l5 5-5 5V7a6 6 0 1 0 6 6h2a8 8 0 1 1-8-8z"/></svg></button>
+ </div>
+ <div class="pinfo"><b id="pTitle"></b>
+  <div class="prog"><span id="cur">0:00</span><input type="range" id="seek" min="0" max="1000" value="0" aria-label="Seek"><span id="dur">0:00</span></div>
+ </div>
+</div></div>
+
+<div class="sub" id="sub"><div class="box">
+ <h3 style="margin-top:0">Subscribe</h3>
+ <p class="meta">Add this feed to any podcast app (Apple Podcasts, Pocket Casts, Overcast, AntennaPod, Podcast Addict…). New sets appear automatically, playback position is remembered and you can download sets for offline listening.</p>
+ <code id="feedUrl"></code>
+ <div class="row">
+  <button class="pill acc" id="copyFeed">Copy feed URL</button>
+  <a class="pill" id="applePod">Apple Podcasts</a>
+  <a class="pill" id="overcast">Overcast</a>
+  <button class="pill" id="closeSub">Close</button>
+ </div>
+</div></div>
+<div class="toast" id="toast"></div>
+
+<audio id="audio" preload="none"></audio>
+<script>
+const SETS = [{"slug": "live-2013-12-23", "title": "Live 23.12.2013", "date": "2013-12-23", "label": "December 2013", "genre": "Electronic", "desc": "Live recording, 23 December 2013.", "tracklist": [], "duration": 2318, "size": 92702430, "audio": "https://fajfersets.z36.web.core.windows.net/audio/live-2013-12-23.mp3", "audio_path": "audio/live-2013-12-23.mp3", "cover": "covers/live-2013-12-23.jpg", "thumb": "covers/live-2013-12-23-400.jpg", "peaks": [0.322, 0.468, 0.475, 0.477, 0.471, 0.467, 0.482, 0.479, 0.473, 0.468, 0.429, 0.351, 0.177, 0.19, 0.439, 0.442, 0.432, 0.427, 0.439, 0.44, 0.439, 0.423, 0.436, 0.442, 0.416, 0.434, 0.397, 0.018, 0.018, 0.2, 0.441, 0.441, 0.433, 0.418, 0.44, 0.45, 0.435, 0.436, 0.435, 0.444, 0.09, 0.055, 0.057, 0.064, 0.064, 0.048, 0.026, 0.018, 0.408, 0.412, 0.404, 0.419, 0.425, 0.371, 0.403, 0.417, 0.408, 0.41, 0.404, 0.4, 0.419, 0.202, 0.091, 0.099, 0.082, 0.025, 0.158, 0.445, 0.45, 0.438, 0.433, 0.449, 0.457, 0.464, 0.429, 0.593, 0.589, 0.574, 0.503, 0.547, 0.494, 0.486, 0.482, 0.432, 0.405, 0.392, 0.424, 0.471, 0.432, 0.409, 0.433, 0.452, 0.437, 0.412, 0.438, 0.391, 0.304, 0.309, 0.398, 0.452, 0.439, 0.422, 0.421, 0.457, 0.413, 0.429, 0.446, 0.454, 0.437, 0.388, 0.313, 0.399, 0.307, 0.278, 0.261, 0.333, 0.292, 0.398, 0.349, 0.257, 0.269, 0.018, 0.018, 0.025, 0.018, 0.254, 0.333, 0.608, 0.606, 0.598, 0.655, 0.597, 0.568, 0.421, 0.413, 0.441, 0.448, 0.432, 0.556, 0.571, 0.574, 0.581, 0.503, 0.375, 0.568, 0.55, 0.522, 0.532, 0.544, 0.536, 0.532, 0.526, 0.524, 0.549, 0.197, 0.135, 0.127, 0.143, 0.153, 0.153, 0.148, 0.13, 0.453, 0.502, 0.525, 0.505, 0.532, 0.467, 0.524, 0.523, 0.487, 0.501, 0.365, 0.018, 0.018, 0.018, 0.018, 0.018, 0.018, 0.018, 0.018, 0.018, 0.018, 0.018, 0.018, 0.018, 0.018, 0.392, 0.564, 0.587, 0.556, 0.551, 0.556, 0.515, 0.018, 0.359, 0.508, 0.513, 0.517, 0.524, 0.494, 0.495, 0.613, 0.627, 0.615, 0.552, 0.745, 0.736, 0.669, 0.665, 0.669, 0.703, 0.794, 0.883, 0.969, 0.967, 0.966, 0.954, 0.96, 0.784, 0.778, 0.777, 0.763, 0.748, 0.836, 0.957, 0.949, 0.956, 0.949, 0.97, 0.963, 0.954, 0.987, 0.973, 0.957, 0.869, 0.871, 0.83, 0.735, 0.196, 0.075, 0.025, 0.025, 0.038, 0.154, 0.642, 0.966, 0.97, 1.0, 0.987, 0.927, 0.921, 0.947, 0.944, 0.92, 0.907, 0.917, 0.905, 0.876, 0.885, 0.88, 0.889, 0.942, 0.864, 0.769, 0.676, 0.469, 0.384, 0.565, 0.682, 0.666, 0.636, 0.419, 0.398, 0.057, 0.242, 0.243, 0.24, 0.251, 0.272, 0.24, 0.278, 0.229, 0.244, 0.25, 0.236, 0.228, 0.257, 0.246, 0.246, 0.239, 0.246, 0.247, 0.248, 0.244, 0.271, 0.239, 0.268, 0.227, 0.24, 0.232, 0.162, 0.113, 0.055, 0.02, 0.046, 0.03, 0.035, 0.047, 0.018, 0.029, 0.055, 0.018, 0.047, 0.033, 0.431, 0.529, 0.598, 0.74, 0.694, 0.7, 0.669, 0.701, 0.569, 0.564, 0.575, 0.575, 0.513, 0.453, 0.566, 0.561, 0.568, 0.57, 0.565, 0.566, 0.567, 0.562, 0.573, 0.567, 0.57, 0.565, 0.539, 0.298, 0.297, 0.329, 0.563, 0.568, 0.569, 0.57, 0.547, 0.532, 0.548, 0.552, 0.552, 0.555, 0.465, 0.558, 0.561, 0.551, 0.556, 0.556, 0.552, 0.556, 0.555, 0.549, 0.55, 0.559, 0.552, 0.553, 0.635, 0.662, 0.665, 0.663, 0.666, 0.663, 0.663, 0.586, 0.461, 0.456, 0.525, 0.568, 0.578, 0.579, 0.573, 0.566, 0.582, 0.582, 0.582, 0.587, 0.591, 0.666, 0.666, 0.667, 0.671, 0.668, 0.663, 0.66, 0.493, 0.018, 0.018], "explicit": false, "source": "2013-12-23_22h59m03_processed.mp3"}];
+const SINGLE = true;
+const $ = s => document.querySelector(s);
+const audio = $('#audio');
+// Start z linku (?t= lub #slug:t) – jednorazowo; poza tym każdy set startuje od 0.
+const startAt = {};
+const fmt = s => { s = Math.max(0, Math.floor(s||0)); const h=Math.floor(s/3600), m=Math.floor(s%3600/60), x=s%60;
+  return (h? h+':'+String(m).padStart(2,'0') : m)+':'+String(x).padStart(2,'0'); };
+const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const ICON_PLAY = '<path d="M8 5v14l11-7z"/>', ICON_PAUSE = '<path d="M6 5h4v14H6zM14 5h4v14h-4z"/>';
+let cur = -1;
+
+function toast(t){ const el=$('#toast'); el.textContent=t; el.classList.add('on'); clearTimeout(toast.t); toast.t=setTimeout(()=>el.classList.remove('on'),1800); }
+
+// ---- lista ----
+const total = SETS.reduce((a,s)=>a+s.duration,0);
+$('#stats').textContent = `${SETS.length} sets · ${Math.round(total/3600)} hours of music`;
+$('#list').innerHTML = SETS.map((s,i)=>{
+  const tl = s.tracklist.length ? `<ol>${s.tracklist.map((t,j)=>`<li data-j="${j}">${'t' in t ? `<a href="#" class="ts" data-t="${t.t}">${fmt(t.t)}</a>`:''}${esc(t.name)}</li>`).join('')}</ol>` : '';
+  const more = (s.desc||tl) ? `<details class="more"${SINGLE?' open':''}><summary>${tl?'Tracklist & notes':'Notes'}</summary>${s.desc?`<div>${esc(s.desc)}</div>`:''}${tl}</details>` : '';
+  return `<article class="set" id="${s.slug}" data-i="${i}">
+   <div class="cov"><img loading="lazy" src="${s.thumb}" alt=""></div>
+   <div class="body">
+    <div class="head"><button class="play" data-i="${i}" aria-label="Play ${esc(s.title)}"><svg viewBox="0 0 24 24">${ICON_PLAY}</svg></button>
+     <div class="ttl"><h2><a class="setlink" href="s/${s.slug}/">${esc(s.title)}</a></h2><div class="meta">${esc(s.label)} · ${fmt(s.duration)}<span class="tag">${esc(s.genre)}</span></div></div></div>
+    <div class="rest"><canvas class="wave" data-i="${i}"></canvas>
+     <div class="tools"><button class="pill resume" data-i="${i}"></button>
+      <button class="pill" data-share="${i}"><svg viewBox="0 0 24 24"><path d="M18 16a3 3 0 0 0-2.2 1l-7-4a3 3 0 0 0 0-2l7-4A3 3 0 1 0 15 5l-7 4a3 3 0 1 0 0 6l7 4a3 3 0 1 0 3-3z"/></svg>Share</button>
+      <a class="pill" href="${s.audio}" download><svg viewBox="0 0 24 24"><path d="M11 4h2v9l3.5-3.5 1.4 1.4L12 16.8 6.1 10.9l1.4-1.4L11 13zM5 18h14v2H5z"/></svg>Download <span class="size">${Math.round(s.size/1048576)} MB</span></a></div>
+     ${more}</div>
+   </div></article>`;
+}).join('');
+
+// ---- waveform ----
+function draw(i){
+  const c = document.querySelector(`canvas.wave[data-i="${i}"]`), s = SETS[i];
+  const dpr = window.devicePixelRatio||1, w = c.clientWidth, h = c.clientHeight;
+  if (!w) return;
+  if (c.width !== Math.round(w*dpr)) { c.width = Math.round(w*dpr); c.height = Math.round(h*dpr); }
+  const g = c.getContext('2d'); g.setTransform(dpr,0,0,dpr,0,0); g.clearRect(0,0,w,h);
+  const pos = i===cur ? audio.currentTime : (startAt[s.slug]||0);
+  const frac = s.duration ? pos/s.duration : 0;
+  const pk = s.peaks || Array.from({length:200},(_,k)=>.35+.25*Math.abs(Math.sin(k*.7)));
+  const bw = 3, gap = 1, n = Math.floor(w/(bw+gap));
+  for (let k=0;k<n;k++){
+    const v = Math.pow(pk[Math.floor(k/n*pk.length)]||0, .6), bh = Math.max(2, v*(h-4));
+    g.fillStyle = (k/n) < frac ? getComputedStyle(document.documentElement).getPropertyValue('--acc') : '#3a4378';
+    g.fillRect(k*(bw+gap), (h-bh)/2, bw, bh);
+  }
+  // znaczniki utworów
+  g.fillStyle='rgba(243,236,210,.35)';
+  s.tracklist.forEach(t=>{ if('t' in t && t.t>0) g.fillRect(Math.round(t.t/s.duration*w),h-6,1,6); });
+}
+const drawAll = () => SETS.forEach((_,i)=>draw(i));
+
+function resumeLabel(i){
+  const s = SETS[i], p = startAt[s.slug]||0, el = document.querySelector(`.resume[data-i="${i}"]`);
+  el.textContent = (p>0 && i!==cur) ? `▶ Play from ${fmt(p)}` : '';
+}
+
+// ---- odtwarzanie ----
+function load(i, at){
+  const s = SETS[i];
+  if (cur !== i){
+    const prev = cur; cur = i;
+    audio.src = s.audio;
+    // inny set = zawsze od 0 (chyba że kliknięto konkretne miejsce lub otwarto link z czasem)
+    const start = at!=null ? at : (startAt[s.slug]||0);
+    Object.keys(startAt).forEach(k=>delete startAt[k]);
+    SETS.forEach((_,k)=>{ if (k!==i) { resumeLabel(k); } });
+    audio.addEventListener('loadedmetadata', ()=>{ audio.currentTime = start; }, {once:true});
+    $('#pImg').src = s.thumb; $('#pTitle').textContent = s.title; $('#dur').textContent = fmt(s.duration);
+    $('#player').classList.add('on');
+    if (prev>=0) draw(prev);
+    resumeLabel(i);
+    if ('mediaSession' in navigator){
+      navigator.mediaSession.metadata = new MediaMetadata({title:s.title, artist:'Fajfer', album:'DJ sets',
+        artwork:[{src:new URL(s.thumb,document.baseURI).href,sizes:'400x400',type:'image/jpeg'},{src:new URL(s.cover,document.baseURI).href,sizes:'1400x1400',type:'image/jpeg'}]});
+    }
+  } else if (at!=null) audio.currentTime = at;
+  audio.play().catch(()=>{});
+}
+function toggle(i){ if (i===cur && !audio.paused) audio.pause(); else load(i); }
+
+function syncButtons(){
+  const playing = !audio.paused;
+  document.querySelectorAll('.play').forEach(b=>b.querySelector('svg').innerHTML = (+b.dataset.i===cur && playing)?ICON_PAUSE:ICON_PLAY);
+  $('#ppIcon').innerHTML = playing?ICON_PAUSE:ICON_PLAY;
+}
+function nowTrack(){
+  if (cur<0) return;
+  const s = SETS[cur], t = audio.currentTime; let j=-1;
+  s.tracklist.forEach((x,k)=>{ if('t' in x && x.t<=t) j=k; });
+  document.querySelectorAll(`#${CSS.escape(s.slug)} .more li`).forEach(li=>li.classList.toggle('now', +li.dataset.j===j));
+  if (j>=0) $('#pTitle').textContent = s.title+' — '+s.tracklist[j].name;
+}
+
+audio.addEventListener('timeupdate', ()=>{
+  const s = SETS[cur]; if (!s) return;
+  $('#cur').textContent = fmt(audio.currentTime);
+  if (!seeking) $('#seek').value = Math.round(audio.currentTime/s.duration*1000);
+  draw(cur); nowTrack();
+  if ('mediaSession' in navigator && navigator.mediaSession.setPositionState && audio.duration)
+    try{ navigator.mediaSession.setPositionState({duration:audio.duration,playbackRate:1,position:audio.currentTime}); }catch(e){}
+});
+audio.addEventListener('play', syncButtons);
+audio.addEventListener('pause', syncButtons);
+audio.addEventListener('ended', ()=>{ if (cur+1<SETS.length) load(cur+1,0); });
+
+let seeking=false;
+const seek = $('#seek');
+seek.addEventListener('input', ()=>{ seeking=true; $('#cur').textContent = fmt(seek.value/1000*SETS[cur].duration); });
+seek.addEventListener('change', ()=>{ audio.currentTime = seek.value/1000*SETS[cur].duration; seeking=false; });
+$('#pp').onclick = ()=> audio.paused ? audio.play() : audio.pause();
+$('#back').onclick = ()=> audio.currentTime = Math.max(0,audio.currentTime-15);
+$('#fwd').onclick = ()=> audio.currentTime = Math.min(audio.duration||1e9,audio.currentTime+30);
+// stała prędkość 1× – bez regulacji
+const normalRate = ()=>{ if (audio.playbackRate!==1) audio.playbackRate=1; if (audio.defaultPlaybackRate!==1) audio.defaultPlaybackRate=1; };
+audio.addEventListener('ratechange', normalRate);
+audio.addEventListener('loadedmetadata', normalRate);
+audio.addEventListener('play', normalRate);
+normalRate();
+
+if ('mediaSession' in navigator){
+  const ms = navigator.mediaSession, h=(a,f)=>{ try{ ms.setActionHandler(a,f);}catch(e){} };
+  h('play',()=>audio.play()); h('pause',()=>audio.pause());
+  h('seekbackward',d=>audio.currentTime=Math.max(0,audio.currentTime-(d.seekOffset||15)));
+  h('seekforward',d=>audio.currentTime+= (d.seekOffset||30));
+  h('seekto',d=>audio.currentTime=d.seekTime);
+  h('previoustrack',()=>{ const s=SETS[cur]; const ts=s.tracklist.filter(t=>'t' in t && t.t < audio.currentTime-3); audio.currentTime = ts.length? ts[ts.length-1].t : 0; });
+  h('nexttrack',()=>{ const s=SETS[cur]; const t=s.tracklist.find(t=>'t' in t && t.t > audio.currentTime+1); if(t) audio.currentTime=t.t; else if(cur+1<SETS.length) load(cur+1,0); });
+}
+
+// ---- zdarzenia listy ----
+$('#list').addEventListener('click', e=>{
+  const p = e.target.closest('.play'); if (p) return toggle(+p.dataset.i);
+  const r = e.target.closest('.resume'); if (r) return load(+r.dataset.i);
+  const ts = e.target.closest('.ts'); if (ts){ e.preventDefault(); const i=+ts.closest('.set').dataset.i; return load(i, +ts.dataset.t); }
+  const sh = e.target.closest('[data-share]'); if (sh){
+    const i=+sh.dataset.share, s=SETS[i]; let url = new URL('s/'+s.slug+'/', document.baseURI).href;
+    if (i===cur && audio.currentTime>5) url += '?t='+Math.floor(audio.currentTime);
+    if (navigator.share) navigator.share({title:'Fajfer – '+s.title, url}).catch(()=>{});
+    else navigator.clipboard.writeText(url).then(()=>toast('Link copied'));
+  }
+});
+$('#list').addEventListener('pointerdown', e=>{
+  const c = e.target.closest('canvas.wave'); if (!c) return;
+  const i=+c.dataset.i, r=c.getBoundingClientRect(); load(i, (e.clientX-r.left)/r.width*SETS[i].duration);
+});
+
+// ---- subskrypcja ----
+const feed = new URL('feed.xml', document.baseURI).href;
+$('#feedUrl').textContent = feed;
+$('#applePod').href = feed.replace(/^https?:/, 'podcast:');
+$('#overcast').href = 'overcast://x-callback-url/add?url='+encodeURIComponent(feed);
+$('#subBtn').onclick = ()=> $('#sub').classList.add('on');
+$('#closeSub').onclick = ()=> $('#sub').classList.remove('on');
+$('#sub').onclick = e=>{ if(e.target.id==='sub') $('#sub').classList.remove('on'); };
+$('#copyFeed').onclick = ()=> navigator.clipboard.writeText(feed).then(()=>toast('Feed URL copied'));
+
+// ---- start ----
+SETS.forEach((_,i)=>resumeLabel(i));
+requestAnimationFrame(drawAll);
+addEventListener('resize', ()=>{ clearTimeout(drawAll.t); drawAll.t=setTimeout(drawAll,100); });
+function fromHash(){
+  const m = decodeURIComponent(location.hash.slice(1)).match(/^([\w-]+)(?::(\d+))?$/); if(!m) return;
+  const i = SETS.findIndex(s=>s.slug===m[1]); if (i<0) return;
+  const el = document.getElementById(m[1]); el.scrollIntoView({behavior:'smooth'}); el.classList.add('hl');
+  if (m[2]) { startAt[m[1]] = +m[2]; resumeLabel(i); draw(i); }
+  history.replaceState(null, '', location.pathname + location.search);
+}
+if (SINGLE) {
+  const t = +new URLSearchParams(location.search).get('t');
+  if (t > 0) { startAt[SETS[0].slug] = t; resumeLabel(0); draw(0); }
+  if (location.search) history.replaceState(null, '', location.pathname);  // odświeżenie = od 0
+  $('#stats').textContent = '';
+} else { addEventListener('hashchange', fromHash); fromHash(); }
+</script>
+</body>
+</html>
