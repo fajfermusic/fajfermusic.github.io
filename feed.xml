@@ -64,21 +64,6 @@ Tracklist:
    <itunes:episodeType>full</itunes:episodeType>
   </item>
   <item>
-   <title>Live 23.12.2013</title>
-   <description>Live recording, 23 December 2013.
-
-December 2013 · Electronic</description>
-   <content:encoded><![CDATA[Live recording, 23 December 2013.<br><br>December 2013 · Electronic]]></content:encoded>
-   <link>https://fajfermusic.github.io/s/live-2013-12-23/</link>
-   <guid isPermaLink="false">fajfer-live-2013-12-23</guid>
-   <pubDate>Mon, 23 Dec 2013 20:00:00 +0000</pubDate>
-   <enclosure url="https://fajfersets.z36.web.core.windows.net/audio/live-2013-12-23.mp3" length="92702430" type="audio/mpeg"/>
-   <itunes:duration>2318</itunes:duration>
-   <itunes:image href="https://fajfermusic.github.io/covers/live-2013-12-23.jpg"/>
-   <itunes:explicit>false</itunes:explicit>
-   <itunes:episodeType>full</itunes:episodeType>
-  </item>
-  <item>
    <title>Summer Hits vol. 303</title>
    <description>Summer stuff from progressive techno with 303 acid drills to dubstep.
 
@@ -168,6 +153,29 @@ Tracklist:
    <enclosure url="https://fajfersets.z36.web.core.windows.net/audio/gadajaca-malpa.mp3" length="166873466" type="audio/mpeg"/>
    <itunes:duration>4172</itunes:duration>
    <itunes:image href="https://fajfermusic.github.io/covers/gadajaca-malpa.jpg"/>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
+   <title>Lost and Found</title>
+   <description>Recorded in 2013, lost, and found again in 2026.
+
+Lost 2013 · found 2026 · Progressive Techno
+
+Tracklist:
+01. Inspirado Por Usted (Guy J Remix)
+02. Guy Gerber - Steady (feat. JAW)
+03. Guy J - Personal Haze
+04. Nicolas Cordero &amp; Kasall &amp; DJ ZERO (Argentina) - The Lake House (Avende Remix)
+05. DJ Yellow &amp; Flowers and Sea Creatures - No One Gets Left Behind (Guy J Remake Mix)
+06. Guy J - Milestone</description>
+   <content:encoded><![CDATA[Recorded in 2013, lost, and found again in 2026.<br><br>Lost 2013 · found 2026 · Progressive Techno<br><br>Tracklist:<br>01. Inspirado Por Usted (Guy J Remix)<br>02. Guy Gerber - Steady (feat. JAW)<br>03. Guy J - Personal Haze<br>04. Nicolas Cordero & Kasall & DJ ZERO (Argentina) - The Lake House (Avende Remix)<br>05. DJ Yellow & Flowers and Sea Creatures - No One Gets Left Behind (Guy J Remake Mix)<br>06. Guy J - Milestone]]></content:encoded>
+   <link>https://fajfermusic.github.io/s/lost-and-found/</link>
+   <guid isPermaLink="false">fajfer-lost-and-found</guid>
+   <pubDate>Tue, 01 Dec 2026 20:00:00 +0000</pubDate>
+   <enclosure url="https://fajfersets.z36.web.core.windows.net/audio/lost-and-found.mp3" length="92891867" type="audio/mpeg"/>
+   <itunes:duration>2318</itunes:duration>
+   <itunes:image href="https://fajfermusic.github.io/covers/lost-and-found.jpg"/>
    <itunes:explicit>false</itunes:explicit>
    <itunes:episodeType>full</itunes:episodeType>
   </item>
